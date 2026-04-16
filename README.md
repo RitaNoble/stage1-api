@@ -21,7 +21,7 @@ node index.js
 
 ### GET /health
 ```json
-{ "status": "healthy" }
+{ "message": "healthy" }
 ```
 
 ### GET /me
@@ -35,7 +35,7 @@ node index.js
 
 ## 🌍 Live URL
 ```
-http://127.0.0.1
+http://3.88.41.191
 ```
 
 ---
