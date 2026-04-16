@@ -12,10 +12,7 @@ app.get('/', (req, res) => {
 
 // Health endpoint
 app.get('/health', (req, res) => {
-  res.status(200).json({ 
-    status: "healthy",
-    timestamp: new Date().toISOString()
-  });
+  res.status(200).json({ message: "healthy" });
 });
 
 // Me endpoint
